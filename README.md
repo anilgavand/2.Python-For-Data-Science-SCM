@@ -1,6 +1,6 @@
-<<<<<<< HEAD
-# Python-For-Data-Science
-=======
+
+# Python-For-Data-Science-SCM
+
 # 2. Python-For-Data-Science-SCM
 This repository is designed for learners who have completed Python basics and want to develop practical data analytics skills using Python. It covers intermediate-level concepts required for data analysis, business intelligence, supply chain analytics, and data science applications.
 >>>>>>> 
