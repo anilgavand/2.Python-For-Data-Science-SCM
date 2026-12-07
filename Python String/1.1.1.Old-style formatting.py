@@ -5,4 +5,3 @@
 name="Anil"
 age= 35
 print("My name is %s and I'm %d" %(name,age))
-ṇ
